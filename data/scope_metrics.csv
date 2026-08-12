@@ -1,0 +1,9 @@
+scope,group,hours_per_bid_estimate,bids_24mo,wins_24mo,count_win_rate,dollar_win_rate,median_win_revenue,median_gp_per_win,total_gp_from_wins,overhead_rate_per_hour
+Commercial windows,commercial,8,377,31,0.0822,0.0617,93476,25058,1944601,69.05
+Commercial showers,commercial,8,115,13,0.1130,0.1251,107729,44977,632709,69.05
+Storefront,storefront,10,236,31,0.1314,0.0713,40323,11984,603758,69.05
+Commercial mirrors,commercial,6,261,25,0.0958,0.1071,25869,9540,323158,69.05
+Single-family windows,single-family,5,154,35,0.2273,0.1180,5710,1200,85082,69.05
+Single-family showers,single-family,5,16,5,0.3125,0.0566,999,312,2585,69.05
+Single-family mirrors,single-family,4,16,4,0.2500,0.2577,1464,458,8107,69.05
+Material-only (any scope),material-only,,20,6,0.3000,0.4928,1463,574,9286,69.05
